@@ -1,0 +1,16 @@
+$ bun --hot index.ts
+Game WebSocket Service running on port 3003
+Client connected: zGAgbHKPWfBw5948AAAB
+Client connected: UCB-mgR10FdmPtVhAAAD
+Client connected: 9Qo6T8682k5rOwIqAAAF
+Client connected: 104LTnoch_3rWhyAAAAH
+Client connected: -Xnt5gFvB41bcsVYAAAJ
+Client disconnected: UCB-mgR10FdmPtVhAAAD
+Client disconnected: zGAgbHKPWfBw5948AAAB
+Client disconnected: 104LTnoch_3rWhyAAAAH
+Client disconnected: -Xnt5gFvB41bcsVYAAAJ
+Client connected: pq99huwTdW_WspSfAAAL
+Client disconnected: 9Qo6T8682k5rOwIqAAAF
+Client connected: A46nlAStNpEvzs6iAAAN
+Client disconnected: pq99huwTdW_WspSfAAAL
+Game created: FSAL54 by 1772173
